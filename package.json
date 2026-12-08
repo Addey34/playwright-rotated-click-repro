@@ -1,0 +1,11 @@
+{
+    "private":  true,
+    "name":  "playwright-rotated-click-repro",
+    "version":  "1.0.0",
+    "dependencies":  {
+                         "playwright":  "1.65.2"
+                     },
+    "scripts":  {
+                    "test":  "node repro.cjs"
+                }
+}
